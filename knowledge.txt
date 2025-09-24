@@ -1,0 +1,2 @@
+Replace this with your private knowledge base content.
+This file will be chunked and embedded locally for RAG.

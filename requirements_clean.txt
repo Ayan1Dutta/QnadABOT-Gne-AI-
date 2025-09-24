@@ -1,0 +1,10 @@
+langchain>=0.2.0
+langchain-community>=0.2.0
+langchain-huggingface>=0.1.0
+chromadb>=0.5.3
+sentence-transformers>=2.5.1
+huggingface_hub>=0.23.0
+duckduckgo-search>=6.1.9
+python-dotenv>=1.0.1
+pydantic>=2.7.0
+pypdf>=4.2.0
